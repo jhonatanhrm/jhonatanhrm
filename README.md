@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Jhonatan 👋
 
-<!--
-**jhonatanhrm/jhonatanhrm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development Student | Brazil 🇧🇷
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Development student at Fatec Guaratinguetá.
+- Interested in Software Engineering and Artificial Intelligence.
+- Building web and mobile applications.
+
+## Technologies
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonatanhrm/jhonatanhrm/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonatanhrm/jhonatanhrm/output/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/jhonatanhrm/jhonatanhrm/output/github-snake.svg">
+</picture>
